@@ -1,30 +1,41 @@
-# 👋 Olá, sou Dostoiewsky Carvalho!
+# DostoLab — Engenharia de Software, IA, IoT e Automação
 
-### Engenheiro de Software & Técnico em Eletrônica
+Olá, sou **Dostoiewsky Carvalho**, engenheiro de software, técnico em eletrônica e fundador da [DostoLab](https://dostolab.com.br/).
+
+Construo produtos digitais e soluções que conectam software, inteligência artificial, infraestrutura, automação e sistemas embarcados — do firmware à nuvem, com foco em aplicações reais e operação em produção.
+
+## Produto em destaque
+
+### [JáAtende](https://jaatende.com.br/)
+
+Plataforma de gestão completa para empresas, clínicas e consultórios. Reúne agenda, mini-CRM, tarefas, financeiro, prontuário eletrônico, apoio clínico com IA e atendimento inteligente via WhatsApp.
+
+- [Conheça o JáAtende Saúde](https://jaatende.com.br/)
+- [Apoio Clínico com IA](https://jaatende.com.br/ac)
+- [DostoLab — empresa responsável](https://dostolab.com.br/)
+
+## Áreas de atuação
+
+- Engenharia de software e produtos SaaS
+- Inteligência artificial aplicada a processos reais
+- APIs, integrações e automação
+- IoT, eletrônica e sistemas embarcados
+- Infraestrutura Linux, containers e serviços em nuvem
+
+## Tecnologias
+
+Python · FastAPI · PostgreSQL · Redis · Docker · JavaScript · Cloudflare Workers · C/C++ · ESP32 · Arduino · Raspberry Pi
+
+## Princípios
+
+Produtos úteis, arquitetura responsável, segurança, privacidade e operação confiável. Este perfil apresenta projetos e informações públicas; o código proprietário dos produtos permanece privado.
+
+## Links oficiais
+
+- [DostoLab](https://dostolab.com.br/)
+- [JáAtende](https://jaatende.com.br/)
+- [Instagram](https://www.instagram.com/dostojf)
 
 ---
 
-- 👀 Tenho interesse em compartilhar meu conhecimento em Tecnologia.
-- 🌱 Atualmente estou aprendendo e evoluindo constantemente.
-- 💞️ Estou procurando colaborar em projetos com microcontroladores e códigos.
-- 📫 Siga-me no Instagram @dostojf
-- 🚀 Sempre em busca de novos desafios e projetos inovadores.
-
----
-
-### 🛠️ Tecnologias & Ferramentas
-
-- **Linguagens:** Python, C/C++, JavaScript
-- **Hardware:** Arduino, ESP32, Raspberry Pi
-- **Ferramentas:** Git, GitHub, VSCode
-
----
-
-### 📊 Projetos em Andamento
-
-Atualmente trabalhando em projetos de automação, IoT e desenvolvimento de software.
-
----
-
-*Última atualização: Maio de 2026*
-<!-- atualizado em 14/05/2026 -->
+**DostoLab** · Engenharia de software, IA, IoT e produtos digitais no Brasil.
