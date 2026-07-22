@@ -14,6 +14,16 @@ Plataforma de gestão completa para empresas, clínicas e consultórios. Reúne 
 - [Apoio Clínico com IA](https://jaatende.com.br/ac)
 - [DostoLab — empresa responsável](https://dostolab.com.br/)
 
+## Projetos públicos
+
+### [DostoLab Engineering Showcase](https://github.com/3DostoProjects/dostolab-engineering-showcase)
+
+Exemplos executáveis e estudos sanitizados sobre arquitetura SaaS, isolamento multi-tenant e qualidade de sistemas com RAG. O repositório demonstra decisões de engenharia sem expor código ou infraestrutura proprietária.
+
+### [JáAtende — apresentação pública](https://github.com/3DostoProjects/jaatende)
+
+Visão institucional dos módulos, do posicionamento e dos princípios técnicos do produto.
+
 ## Áreas de atuação
 
 - Engenharia de software e produtos SaaS
