@@ -24,6 +24,20 @@ Exemplos executáveis e estudos sanitizados sobre arquitetura SaaS, isolamento m
 
 Visão institucional dos módulos, do posicionamento e dos princípios técnicos do produto.
 
+## Projetos embarcados abertos
+
+Códigos e circuitos livres para consulta, estudo e download. É a minha retribuição à comunidade open source.
+
+| Coleção | O que tem |
+| --- | --- |
+| [Projetos com Arduino](https://github.com/3DostoProjects/arduino-projetos) | Trena ultrassônica, rádio FM, carrinho Bluetooth, data logger para Excel e estudos básicos |
+| [Projetos com ESP32](https://github.com/3DostoProjects/esp32-projetos) | Automação residencial, painel com toque, jogos em display, gráficos e FreeRTOS |
+| [Projetos IoT com ESP8266](https://github.com/3DostoProjects/esp8266-iot) | Nível da caixa d'água, servidor web, access point comentado e relé pelo celular |
+| [Projetos com Raspberry Pi](https://github.com/3DostoProjects/raspberry-pi-projetos) | Placa de osciloscópio, MicroPython, jogo no Pico e relógio em papel eletrônico |
+| [CLP com Arduino](https://github.com/3DostoProjects/clp-arduino) | Painel de comando, botão com dupla função e controle de velocidade de motor |
+
+Os autores que me ensinaram e inspiraram estão em [Créditos e referências](CREDITOS.md).
+
 ## Áreas de atuação
 
 - Engenharia de software e produtos SaaS
