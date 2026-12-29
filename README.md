@@ -1,6 +1,6 @@
 # DostoLab — Engenharia de Software, IA, IoT e Automação
 
-Olá, sou **Dostoiewsky Carvalho**, engenheiro de software, técnico em eletrônica e fundador da [DostoLab](https://dostolab.com.br/).
+Olá, sou **Dostoiewsky Carvalho**, engenheiro de software, técnico em eletrônica e fundador da [DostoLab Tecnologia](https://dostolab.com.br/).
 
 Construo produtos digitais e soluções que conectam software, inteligência artificial, infraestrutura, automação e sistemas embarcados — do firmware à nuvem, com foco em aplicações reais e operação em produção.
 
@@ -42,9 +42,10 @@ Produtos úteis, arquitetura responsável, segurança, privacidade e operação 
 
 ## Links oficiais
 
-- [DostoLab](https://dostolab.com.br/)
+- [DostoLab Tecnologia](https://dostolab.com.br/)
 - [JáAtende](https://jaatende.com.br/)
 - [Instagram](https://www.instagram.com/dostojf)
+- [LinkedIn](https://www.linkedin.com/in/dostoiewsky-carvalho)
 
 ---
 
