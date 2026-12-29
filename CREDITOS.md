@@ -32,4 +32,4 @@ O código destes não está nesta conta. Siga os links para ver os originais.
 - [GPIO Viewer](https://github.com/thelastoutpostworkshop/gpio_viewer): pinos do ESP32 em tempo real
 - Exemplos oficiais de Espressif, LilyGO, Waveshare, Freenove, Pololu e MajicDesigns
 
-Faltou alguém ou algum crédito está errado? Abra uma issue que eu corrijo.
+Faltou alguém ou algum crédito está errado? Abra uma issue na coleção do projeto que eu corrijo.
