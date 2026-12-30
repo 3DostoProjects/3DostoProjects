@@ -37,6 +37,7 @@ Aplicações em Python para consulta, estudo e download.
 | [Cérebro por Voz](https://github.com/3DostoProjects/cerebro-por-voz) | Assistente de voz que cria tarefas no GitHub, anota no Notion e marca compromissos na agenda |
 | [HyperChat Ollama](https://github.com/3DostoProjects/hyper-chat-ollama) | Chat com IA que roda inteiro no Mac, direto de um SSD externo, sem nuvem |
 | [Voz no Terminal](https://github.com/3DostoProjects/voz-no-terminal) | Assistente de voz em português no terminal, com transcrição e voz locais, memória e três modos de conversa |
+| [Uptime Kuma com Alertas no Telegram](https://github.com/3DostoProjects/guia-uptime-kuma-telegram) | Guia para vigiar o servidor de casa com o Uptime Kuma e receber no Telegram o aviso quando algo cai |
 
 ## Projetos embarcados abertos
 
