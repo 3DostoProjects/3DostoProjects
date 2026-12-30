@@ -38,6 +38,9 @@ Aplicações em Python para consulta, estudo e download.
 | [HyperChat Ollama](https://github.com/3DostoProjects/hyper-chat-ollama) | Chat com IA que roda inteiro no Mac, direto de um SSD externo, sem nuvem |
 | [Voz no Terminal](https://github.com/3DostoProjects/voz-no-terminal) | Assistente de voz em português no terminal, com transcrição e voz locais, memória e três modos de conversa |
 | [Uptime Kuma com Alertas no Telegram](https://github.com/3DostoProjects/guia-uptime-kuma-telegram) | Guia para vigiar o servidor de casa com o Uptime Kuma e receber no Telegram o aviso quando algo cai |
+| [Manuais com Busca e IA](https://github.com/3DostoProjects/manuais-com-busca-e-ia) | Central de manuais em Markdown com busca, editor e assistente de IA que responde citando a fonte |
+| [Central IoT para ESP32 e ESP8266](https://github.com/3DostoProjects/central-iot-esp32-esp8266) | Painel para placas ESP32 e ESP8266, com estado ao vivo, gráficos e comandos por MQTT |
+| [Estoque de Componentes Eletrônicos](https://github.com/3DostoProjects/estoque-componentes-eletronicos) | Estoque de componentes eletrônicos: quantidade, gaveta, valor e aviso do que está acabando |
 
 ## Projetos embarcados abertos
 
