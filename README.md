@@ -24,6 +24,16 @@ Exemplos executáveis e estudos sanitizados sobre arquitetura SaaS, isolamento m
 
 Visão institucional dos módulos, do posicionamento e dos princípios técnicos do produto.
 
+## Soluções de engenharia abertas
+
+Aplicações em Python para consulta, estudo e download.
+
+| Projeto | O que faz |
+| --- | --- |
+| [DostoLab AI Chat](https://github.com/3DostoProjects/dostolab-ai-chat) | Chat técnico com IA que lê os seus arquivos e guarda o histórico no seu computador |
+| [Painel IoT com ESP32 e MQTT](https://github.com/3DostoProjects/painel-iot-esp32-mqtt) | Placa ESP32 envia sensores por Wi-Fi e o painel mostra tudo ao vivo no navegador |
+| [Simulador do painel IoT](https://github.com/3DostoProjects/simulador-painel-iot) | A mesma tela com dados simulados, para testar sem a placa |
+
 ## Projetos embarcados abertos
 
 Códigos e circuitos livres para consulta, estudo e download. É a minha retribuição à comunidade open source.
