@@ -33,6 +33,9 @@ Aplicações em Python para consulta, estudo e download.
 | [DostoLab AI Chat](https://github.com/3DostoProjects/dostolab-ai-chat) | Chat técnico com IA que lê os seus arquivos e guarda o histórico no seu computador |
 | [Painel IoT com ESP32 e MQTT](https://github.com/3DostoProjects/painel-iot-esp32-mqtt) | Placa ESP32 envia sensores por Wi-Fi e o painel mostra tudo ao vivo no navegador |
 | [Simulador do painel IoT](https://github.com/3DostoProjects/simulador-painel-iot) | A mesma tela com dados simulados, para testar sem a placa |
+| [Sentinela do Nobreak](https://github.com/3DostoProjects/sentinela-nobreak) | Arduino percebe a queda de energia e desliga o servidor com segurança antes que a bateria acabe |
+| [Cérebro por Voz](https://github.com/3DostoProjects/cerebro-por-voz) | Assistente de voz que cria tarefas no GitHub, anota no Notion e marca compromissos na agenda |
+| [HyperChat Ollama](https://github.com/3DostoProjects/hyper-chat-ollama) | Chat com IA que roda inteiro no Mac, direto de um SSD externo, sem nuvem |
 
 ## Projetos embarcados abertos
 
